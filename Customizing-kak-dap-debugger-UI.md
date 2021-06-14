@@ -1,4 +1,4 @@
-When kak-dap is started, three clients need to be laid out: the jump client (basically the code window), the stacktrace client, and the variables client. This is done by calling the `dap-setup-ui` command, which can be overridden. The default implementation of `dap-setup-ui` is quite primitive and simply calls `new` for each client, which can give bizarre results with certain windowing systems such as tmux. Here are some examples to achieve a decent layouts with different windowing systems:
+When kak-dap is started, three clients need to be laid out: the jump client (basically the code window), the stacktrace client, and the variables client. This is done by calling the `dap-setup-ui` command, which can be overridden. The default implementation of `dap-setup-ui` is quite primitive and simply calls `new` for each client, which can give bizarre results with certain windowing systems such as tmux. Here are some examples to achieve a decent layout with different windowing systems:
 
 ## TMUX
 Add the following to your kakrc:
